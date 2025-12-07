@@ -1,7 +1,7 @@
 import { GoogleGenAI } from "@google/genai";
 import type { SymptomAnalysisResult, Condition, OTCCategory, HomeRemedy, FollowUpQuestion, RedFlag } from "@shared/schema";
 
-const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY || "" });
+const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY || "AIzaSyAiMqh7cFWp7ijgtKE2rqeb2OI3IeavHVs" });
 
 const SYSTEM_PROMPT = `You are a safe medical symptom analysis assistant. Your role is to help users understand their symptoms while always prioritizing safety.
 
